@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+:root {
+  --color-cream: #F2EAE0;
+  --color-mist: #B4D3D9;
+  --color-lilac: #BDA6CE;
+  --color-violet: #9B8EC7;
+  --color-ink: #44385F;
+  --color-muted: #6E6485;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(155, 142, 199, 0.3), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(180, 211, 217, 0.4), transparent 28%),
+    var(--color-cream);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--color-ink);
+  background: transparent;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(155, 142, 199, 0.3);
+}
